@@ -1,3 +1,8 @@
+
+> **Status:** Archived  
+> This repository is archived and maintained only for historical and learning reference.
+_____________________________________________________________________________________________
+
 **Resumo da Análise de Expectativa de Vida**
 
 Nossa análise utilizou um modelo estatístico para examinar como diversos fatores influenciam a expectativa de vida. Os resultados oferecem insights valiosos que podem orientar estratégias de saúde pública e alocação de recursos.
